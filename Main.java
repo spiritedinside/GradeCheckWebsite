@@ -5,9 +5,10 @@ public class Main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        // throughout the code, I decided to use System.out.println() and its Scanner method
+        // Throughout the code, I decided to use System.out.println() and its Scanner method
         // instead of IO.println() & IO.readln() to keep the formatting consistent. Using code such
         // as input.close() helps end programs so input doesn't leak into other input.
+        System.out.println("Welcome to grade checker!");
         System.out.print("Enter the number of classes: ");
         int numberOfClasses = input.nextInt();
 
@@ -20,8 +21,8 @@ public class Main {
             return;
         }
 
-        // using ArrayList<> for storing user inputs as the user adds more to the array
-        // rather than a normal array, which would need a fixed size.
+        // Using ArrayList<> for storing user inputs as the user creates the array
+        // size, rather than a normal array, which would need a fixed size.
         ArrayList<Double> weights = new ArrayList<>();
         int totalWeight = 0;
 
@@ -35,7 +36,7 @@ public class Main {
                 return;
             }
 
-            // these lines shocked me! I didn't realize how simple it was to add on weights as
+            // These lines shocked me! I didn't realize how simple it was to add on weights as
             // the user inserts them. It also allows the program to check whether the entered 
             // weights add up to 100, giving more sensible logic to the program, and less room
             // for user errors.
