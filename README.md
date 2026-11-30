@@ -1,38 +1,47 @@
-# Grade Check Website
-#  
-# ABOUT
-#  
-A website made specifically for students at Purdue University to track their grades accurately.
-#  
-# Project timeline:
-#  
-- ✓ 1. Create git repo 
-- 2. Code the needed logic and math equations in Java
-- 3. Make sure there’s a text interface that can be tested and function properly in Java before moving over to the web design
-- 4. Form a basic skeleton using HTML and a little CSS
-- 5. Implement Java code into JavaScript and test if everything works
-- 6. Add more CSS to make the website look presentable
-- 7. Get some other students to test the website on their own to see if it works for them
-- 8. Implement a database to store larger data if needed 
-- 9. Apply any finishing touches
-#  
-# MVP Scope: 
-- Working code that uses real-time math equations to calculate the student's grade
-- Student will need to find the percentage grade of each category and implement it into the system beforehand
-- A data system that captures the student’s data and stores it for that specific student
-- An interface that is accessible and works well enough for the student to navigate the website (no GUI/ text-based)
-#  
-# Future Plans:
-- Beautiful GUI that is simple but effective enough for the student to navigate the website
-- Using student emails and student names to store data 
-- Allowing the student to enter every individual grade, while the program does all of the calculations itself
-- Erasing all data before the next semester starts
-#  
-# Tech Stack:
-- Java for basic coding before implementing code in JavaScript
-- HTML, CSS, and JavaScript for website layout and design
-- CSV file for storing data
-- Possible use of an external database if a CSV file can’t store enough data
-# 
-# More detailed design document at this Google Docs link:
-# https://docs.google.com/document/d/1fDDpHXFLMo59-l6jibhfL3b7HXLWNgqxdZZzj4h8dHY/edit?usp=sharing
+# Online Grade Checker
+
+This program gives the user the ability to calculate their class grades based on the weight percentages and the points from total/earned weight categories.
+
+## The Problem
+
+Purdue University doesn't offer an official gradebook for its students, making calculating grades through Brightspace a very tedious and time-consuming task. By creating this grade-checking program, it allows students the simplicity of calculating their grades using an online program that does the tedious work for them.
+
+## How It Works
+
+When the program initiates, it prompts the user to enter how many classes will be used. After the user provides input, the program asks how many weighted categories are used within each class. Depending on the answers to those two questions, the user will be asked to enter the weight percentage points (as a whole number), and the earned points and total points for each weighted category. Behind the scenes, the program is storing all these values in an ArrayList<> and using nested for-loops to compute the final grade. To get the final grade, the program first computes the earned points, divides it by the total points, and then multiplies it by the weight percentage point as a whole number, removing any answers less than 1. The program then takes these totals of each weighted category and adds them all up, revealing the final grade for that class. It does this process for each class, depending on how many classes were entered by the user.
+
+![System diagram](GradeCheckerFlowChart.drawio.png)
+
+## Tech Stack
+
+- **Language:** Java
+- **Libraries:** java.util.ArrayList, java.util.Scanner
+- **External tools:** none (as of yet)
+
+## Setup
+
+1. Download VS Code and install the Java JDK from this website (https://www.oracle.com/java/technologies/downloads/#java27).
+2. Need help with installing the Java JDK? Follow this link and find your device (https://docs.oracle.com/en/java/javase/27/install/overview-jdk-installation.html)
+3. Open VS Code and click the four boxes on the left side of the screen.
+4. Install the following extensions for Java to run in VS Code: "Java Extension Pack", "Maven for Java", "Spring Boot Extension Pack"
+5. You may need to configure Java in VS Code, so press CTRL + SHIFT + P and type "Java: Configure Java Runtime". Then set the path to your JDK Installation.
+6. After Java is fully installed, you can upload the GitHub repo by clicking "Clone git repository" on the homepage.
+7. After opening the repo, in the upper left-hand corner, click on the three dots and navigate to the "Terminal" tab.
+8. Once you're there, type "javac Main.java". This checks for errors in the code (there should be none).
+9. If nothing pops up, type "java Main", which will allow you access to the grade checker!
+
+## usage
+
+Example images for following the setup:
+
+1 & 2. Follow the links 
+3. 
+
+## Roadmap
+
+- [X] Create GitHub Repo
+- [X] Create Java code w/ comments
+- [ ] Add a feature that allows the user to change the number of weight categories per class
+- [ ] Implement a website that utilizes the Java code
+
+## Virginia Walthers

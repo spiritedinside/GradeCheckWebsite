@@ -5,9 +5,10 @@ public class Main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        // throughout the code, I decided to use System.out.println() and its Scanner method
+        // Throughout the code, I decided to use System.out.println() and its Scanner method
         // instead of IO.println() & IO.readln() to keep the formatting consistent. Using code such
         // as input.close() helps end programs so input doesn't leak into other input.
+        System.out.println("Welcome to grade checker!");
         System.out.print("Enter the number of classes: ");
         int numberOfClasses = input.nextInt();
 
