@@ -21,17 +21,27 @@ When the program initiates, it prompts the user to enter how many classes will b
 ## Setup
 
 1. Download VS Code and install the Java JDK from this website (https://www.oracle.com/java/technologies/downloads/#java27).
-2. Open VS Code and click the four boxes on the left side of the screen.
-3. Install the following extensions for Java to run in VS Code: "Java Extension Pack", "Maven for Java", "Spring Boot Extension Pack"
-4. You may need to configure Java in VS Code, so press CTRL + SHIFT + P and type "Java: Configure Java Runtime". Then set the path to your JDK Installation.
-5. After Java is fully installed, you can upload the GitHub repo by clicking "Clone git repository" on the homepage.
-6. After opening the repo, in the upper left-hand corner, click on the three dots and navigate to the "Terminal" tab.
-7. Once you're there, type "javac Main.java". This checks for errors in the code (there should be none).
-8. If nothing pops up, type "java Main", which will allow you access to the grade checker!
+2. Need help with installing the Java JDK? Follow this link and find your device (https://docs.oracle.com/en/java/javase/27/install/overview-jdk-installation.html)
+3. Open VS Code and click the four boxes on the left side of the screen.
+4. Install the following extensions for Java to run in VS Code: "Java Extension Pack", "Maven for Java", "Spring Boot Extension Pack"
+5. You may need to configure Java in VS Code, so press CTRL + SHIFT + P and type "Java: Configure Java Runtime". Then set the path to your JDK Installation.
+6. After Java is fully installed, you can upload the GitHub repo by clicking "Clone git repository" on the homepage.
+7. After opening the repo, in the upper left-hand corner, click on the three dots and navigate to the "Terminal" tab.
+8. Once you're there, type "javac Main.java". This checks for errors in the code (there should be none).
+9. If nothing pops up, type "java Main", which will allow you access to the grade checker!
+
+## usage
+
+Example images for following the setup:
+
+1 & 2. Follow the links 
+3. 
 
 ## Roadmap
 
 - [X] Create GitHub Repo
-- [X] Java code w/ comments
+- [X] Create Java code w/ comments
+- [ ] Add a feature that allows the user to change the number of weight categories per class
+- [ ] Implement a website that utilizes the Java code
 
 ## Virginia Walthers
