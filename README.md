@@ -10,8 +10,6 @@ Purdue University doesn't offer an official gradebook for its students, making c
 
 When the program initiates, it prompts the user to enter how many classes will be used. After the user provides input, the program asks how many weighted categories are used within each class. Depending on the answers to those two questions, the user will be asked to enter the weight percentage points (as a whole number), and the earned points and total points for each weighted category. Behind the scenes, the program is storing all these values in an ArrayList<> and using nested for-loops to compute the final grade. To get the final grade, the program first computes the earned points, divides it by the total points, and then multiplies it by the weight percentage point as a whole number, removing any answers less than 1. The program then takes these totals of each weighted category and adds them all up, revealing the final grade for that class. It does this process for each class, depending on how many classes were entered by the user.
 
-![System diagram](docs/diagram.png)
-
 ## Tech Stack
 
 - **Language:** Java
