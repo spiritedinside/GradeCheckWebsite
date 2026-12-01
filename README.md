@@ -57,35 +57,61 @@ Sample code of how the grade checker works (user input is bolded):
 Enter the number of classes: **2**
 
 Class 1
+
 Enter the number of weighted categories for this class: **3**
+
 Enter the whole-number weight for category 1: **25**
+
 Enter the whole-number weight for category 2: **25**
+
 Enter the whole-number weight for category 3: **50**
 
 Class 1
-Category 1 ~ earned points: **25**   
+
+Category 1 ~ earned points: **25**
+
 Category 1 ~ total possible points: **50**
+
 Category 1 contributes: 12.50%
+
 Category 2 ~ earned points: **45**
+
 Category 2 ~ total possible points: **50**
+
 Category 2 contributes: 22.50%
+
 Category 3 ~ earned points: **75**
+
 Category 3 ~ total possible points: **100**
+
 Category 3 contributes: 37.50%
+
 Final grade for Class 1: 72.50%
 
-Class 2
-Enter the number of weighted categories for this class: **2**
-Enter the whole-number weight for category 1: **50**
-Enter the whole-number weight for category 2: **50**
 
 Class 2
+
+Enter the number of weighted categories for this class: **2**
+
+Enter the whole-number weight for category 1: **50**
+
+Enter the whole-number weight for category 2: **50**
+
+
+Class 2
+
 Category 1 ~ earned points: **70**
+
 Category 1 ~ total possible points: **90**
+
 Category 1 contributes: 38.89%
+
 Category 2 ~ earned points: **95**
+
 Category 2 ~ total possible points: **100**
+
 Category 2 contributes: 47.50%
+
 Final grade for Class 2: 86.39%
 
 ## Roadmap
