@@ -20,15 +20,35 @@ When the program initiates, it prompts the user to enter how many classes will b
 
 ## Setup
 
-1. Download VS Code and install the Java JDK from this website (https://www.oracle.com/java/technologies/downloads/#java27).
-2. Need help with installing the Java JDK? Follow this link and find your device (https://docs.oracle.com/en/java/javase/27/install/overview-jdk-installation.html)
+1. Navigate to this link (https://github.com/spiritedinside/GradeCheckWebsite) and click "Fork"
+2. After clicking the Fork button, click "Create Fork". This will give you a direct copy of the code.
 3. Open VS Code and click the four boxes on the left side of the screen.
-4. Install the following extensions for Java to run in VS Code: "Java Extension Pack", "Maven for Java"
-5. You may need to configure Java in VS Code, so press CTRL + SHIFT + P and type "Java: Configure Java Runtime". Then set the path to your JDK Installation.
-6. After Java is fully installed, you can upload the GitHub repo by clicking "Clone git repository" on the homepage.
-7. After opening the repo, in the upper left-hand corner, click on the three dots and navigate to the "Terminal" tab.
-8. Once you're there, type "javac Main.java". This checks for errors in the code (there should be none).
-9. If nothing pops up, type "java Main", which will allow you access to the grade checker!
+4. Install the following extension for Java to run in VS Code: "Extension Pack for Java" by Microsoft.
+5. VS Code will prompt you to install a Java JDK. Go ahead and install it if it's not installed already.
+6. After Java is fully installed, you can upload the GitHub repo by clicking "Clone git repository" on the homepage OR you can go over to the Source Control icon (three dots with branches) and click "Clone repository".
+7. If step 6 prompts you to download Git for your device, go ahead and download it.
+8. In the search bar, click "Choose from GitHub". Select a location for the file and open the repository. You have officially entered the repository!
+9. After opening the repo, in the upper left-hand corner, navigate to the "Terminal" tab or click on the three dots to find the "Terminal" tab. Click "New terminal".
+10. Type "java Main", which will allow you to access the grade checker!
+
+IF YOU DO NOT HAVE VS CODE OR GITHUB INSTALLED
+
+1. Go to (github.com/signup) and make a GitHub account if you haven't already.
+2. After creating an account, go to (https://github.com/spiritedinside/GradeCheckWebsite) and click "Fork"
+3. After clicking the Fork button, click "Create Fork". This will give you a direct copy of the code.
+4. Download VS Code at this link (https://code.visualstudio.com/download).
+5. Open VS Code and click the four boxes on the left side of the screen.
+6. Install the following extension for Java to run in VS Code: "Extension Pack for Java"
+7. VS Code will prompt you to install a Java JDK. Go ahead and install it.
+8. Now that Java is installed, click the profile icon in the bottom-left corner and click "Sign in to use GitHub Copilot"
+9. VS Code will ask you to link your GitHub account. Go ahead and link it.
+10. Go over to the "Source control" icon (three dots with branches) and click "Download Git for ---"
+11. Follow that website and download Git for your device.
+12. After Git is installed on your device, go to the same icon and click "Clone repository"
+13. In the search bar, click "Choose from GitHub" and connect your GitHub account.
+14. After connecting, select a location for the file and open the repository. You have officially entered the repository!
+15. In the upper left-hand corner, navigate to the "Terminal" tab or click on the three dots. Click "New terminal".
+16. Type "java Main", which will allow you to access the grade checker!
 
 ## usage
 
