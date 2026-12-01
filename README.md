@@ -8,7 +8,7 @@ Purdue University doesn't offer an official gradebook for its students, making c
 
 ## How It Works
 
-When the program initiates, it prompts the user to enter how many classes will be used. After the user provides input, the program asks how many weighted categories are used within each class. Depending on the answers to those two questions, the user will be asked to enter the weight percent of each category (as a whole number), and the earned points & total points for each weighted category. Behind the scenes, the program is storing all these values in an ArrayList<> and using nested for-loops to compute the final grade. To get the final grade, the program first computes the earned points, divides it by the total points, and then multiplies it by the weight percentage point as a whole number, removing any answers less than 1. The program then takes these totals of each weighted category and adds them all up, revealing the final grade for that class. It does this process for each class, depending on how many classes were entered by the user.
+When the program initiates, it prompts the user to enter how many classes will be used to calculate final grades. After the user provides input, the program asks how many weighted categories are used within each class. Depending on the answers to those two questions, the user will be asked to enter the weight percent of each category (as a whole number) and the earned points & total points for each weighted category. Behind the scenes, the program is storing all these values in an ArrayList<> and using nested for-loops to compute the final grade. To get the final grade, the program first computes the earned points, divides them by the total points, and then multiplies the result by the weight as a whole number. The program then takes these totals of each weighted category and adds them all up, revealing the final grade for that class. It does this process for each class, depending on how many classes were entered by the user.
 
 ![System diagram](GradeCheckerFlowChart.drawio.png)
 
@@ -22,22 +22,22 @@ When the program initiates, it prompts the user to enter how many classes will b
 
 1. Navigate to this link (https://github.com/spiritedinside/GradeCheckWebsite) and click "Fork"
 2. After clicking the Fork button, click "Create Fork". This will give you a direct copy of the code.
-3. Open VS Code and click the four boxes on the left side of the screen.
+3. Open VS Code and click the four-box icon on the left side of the screen.
 4. Install the following extension for Java to run in VS Code: "Extension Pack for Java" by Microsoft.
 5. VS Code will prompt you to install a Java JDK. Go ahead and install it if it's not installed already.
 6. After Java is fully installed, you can upload the GitHub repo by clicking "Clone git repository" on the homepage OR you can go over to the Source Control icon (three dots with branches) and click "Clone repository".
 7. If step 6 prompts you to download Git for your device, go ahead and download it.
 8. In the search bar, click "Choose from GitHub". Select a location for the file and open the repository. You have officially entered the repository!
 9. After opening the repo, in the upper left-hand corner, navigate to the "Terminal" tab or click on the three dots to find the "Terminal" tab. Click "New terminal".
-10. Type "java Main", which will allow you to access the grade checker!
+10. Type "java Main" (make sure the M in Main is capitalized), which will allow you to access the grade checker!
 
-IF YOU DO NOT HAVE VS CODE OR GITHUB INSTALLED
+**IF YOU DO NOT HAVE VS CODE OR GITHUB INSTALLED**
 
 1. Go to (github.com/signup) and make a GitHub account if you haven't already.
 2. After creating an account, go to (https://github.com/spiritedinside/GradeCheckWebsite) and click "Fork"
 3. After clicking the Fork button, click "Create Fork". This will give you a direct copy of the code.
 4. Download VS Code at this link (https://code.visualstudio.com/download).
-5. Open VS Code and click the four boxes on the left side of the screen.
+5. Open VS Code and click the four-box icon on the left side of the screen.
 6. Install the following extension for Java to run in VS Code: "Extension Pack for Java"
 7. VS Code will prompt you to install a Java JDK. Go ahead and install it.
 8. Now that Java is installed, click the profile icon in the bottom-left corner and click "Sign in to use GitHub Copilot"
@@ -48,20 +48,51 @@ IF YOU DO NOT HAVE VS CODE OR GITHUB INSTALLED
 13. In the search bar, click "Choose from GitHub" and connect your GitHub account.
 14. After connecting, select a location for the file and open the repository. You have officially entered the repository!
 15. In the upper left-hand corner, navigate to the "Terminal" tab or click on the three dots. Click "New terminal".
-16. Type "java Main", which will allow you to access the grade checker!
+16. Type "java Main" (make sure the M in Main is capitalized), which will allow you to access the grade checker!
 
 ## usage
 
-Example images for following the setup:
+Sample code of how the grade checker works (user input is bolded):
 
-1 & 2. Follow the links 
-3. 
+Enter the number of classes: **2**
+
+Class 1
+Enter the number of weighted categories for this class: **3**
+Enter the whole-number weight for category 1: **25**
+Enter the whole-number weight for category 2: **25**
+Enter the whole-number weight for category 3: **50**
+
+Class 1
+Category 1 ~ earned points: **25**   
+Category 1 ~ total possible points: **50**
+Category 1 contributes: 12.50%
+Category 2 ~ earned points: **45**
+Category 2 ~ total possible points: **50**
+Category 2 contributes: 22.50%
+Category 3 ~ earned points: **75**
+Category 3 ~ total possible points: **100**
+Category 3 contributes: 37.50%
+Final grade for Class 1: 72.50%
+
+Class 2
+Enter the number of weighted categories for this class: **2**
+Enter the whole-number weight for category 1: **50**
+Enter the whole-number weight for category 2: **50**
+
+Class 2
+Category 1 ~ earned points: **70**
+Category 1 ~ total possible points: **90**
+Category 1 contributes: 38.89%
+Category 2 ~ earned points: **95**
+Category 2 ~ total possible points: **100**
+Category 2 contributes: 47.50%
+Final grade for Class 2: 86.39%
 
 ## Roadmap
 
 - [X] Create GitHub Repo
 - [X] Create Java code w/ comments
-- [ ] Add a feature that allows the user to change the number of weight categories per class
+- [X] Add a feature that allows the user to change the number of weight categories per class
 - [ ] Implement a website that utilizes the Java code
 
 ## Virginia Walthers
