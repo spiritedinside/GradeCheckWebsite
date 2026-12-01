@@ -117,7 +117,7 @@ Final grade for Class 2: 86.39%
 ## Roadmap
 
 - [X] Create GitHub Repo
-- [X] Create Java code w/ comments
+- [X] Create Java code w/ comments (MVP)
 - [X] Add a feature that allows the user to change the number of weight categories per class
 - [ ] Add a feature that allows the student to enter grades for all individual coursework (assignments, projects, exams, etc.).
 - [ ] Implement a website that utilizes the Java code
